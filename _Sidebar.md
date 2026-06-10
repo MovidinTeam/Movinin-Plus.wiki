@@ -9,6 +9,7 @@
 1. [Overview](https://github.com/MovidinTeam/Movinin-Plus/wiki/Overview)  
 1. [Software Architecture](https://github.com/MovidinTeam/Movinin-Plus/wiki/Software-Architecture)  
 1. [Install Guide (Self-hosted)](https://github.com/MovidinTeam/Movinin-Plus/wiki/Installing-(Self%E2%80%90hosted))  
+1. [Modules and Components](./Modules-and-Components)
 1. [Install Guide (Docker)](https://github.com/MovidinTeam/Movinin-Plus/wiki/Installing-(Docker))  
    1. [Docker Image](https://github.com/MovidinTeam/Movinin-Plus/wiki/Installing-(Docker)#docker-image)  
    1. [SSL](https://github.com/MovidinTeam/Movinin-Plus/wiki/Installing-(Docker)#ssl) 
