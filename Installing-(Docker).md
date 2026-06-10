@@ -6,7 +6,7 @@ This section describes how to build Movin' In Docker image and run it in a Docke
 
 1. Clone Movin' In repo:
 ```bash
-git clone https://github.com/aelassas/movinin.git
+git clone https://github.com/MovidinTeam/Movinin-Plus.git
 ```
 2. Create `./backend/.env.docker` file with the following content:
 ```env
@@ -134,7 +134,7 @@ Replace `localhost` with an IP or FQDN. That is if you access the backend from h
 
 Leave `localhost` if you want to test locally.
 
-If you want to enable push notifications in the mobile app, follow these [instructions](https://github.com/aelassas/movinin/wiki/Build-Mobile-App#configuration) and set the following option:
+If you want to enable push notifications in the mobile app, follow these [instructions](https://github.com/MovidinTeam/Movinin-Plus/wiki/Build-Mobile-App#configuration) and set the following option:
 ```env
 MI_EXPO_ACCESS_TOKEN=EXPO_ACCESS_TOKEN
 ```
