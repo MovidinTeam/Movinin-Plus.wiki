@@ -1,5 +1,3 @@
-# Modules and Components
-
 This page describes the main modules and components of the Movin' In platform.
 
 For an overview of the system design, see [Software Architecture](Software-Architecture).
