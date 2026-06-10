@@ -6,21 +6,21 @@
 -->
 
 ## Table Of Contents
-   1. [Overall Architecture](https://github.com/aelassas/movinin/wiki/Architecture#overall-architecture)
-   1. [Technologies Overview](https://github.com/aelassas/movinin/wiki/Architecture#technologies-overview)
-   1. [TypeScript Across the Stack](https://github.com/aelassas/movinin/wiki/Architecture#typescript-across-the-stack)
-   1. [Platform Highlights](https://github.com/aelassas/movinin/wiki/Architecture#platform-highlights)
-   1. [Backend](https://github.com/aelassas/movinin/wiki/Architecture#backend)
-   1. [Frontend](https://github.com/aelassas/movinin/wiki/Architecture#frontend)
-   1. [Admin Panel](https://github.com/aelassas/movinin/wiki/Architecture#admin-panel)
-   1. [Mobile App](https://github.com/aelassas/movinin/wiki/Architecture#mobile-app)
-   1. [Shared Packages](https://github.com/aelassas/movinin/wiki/Architecture#shared-packages)
-   1. [Architecture Principles](https://github.com/aelassas/movinin/wiki/Architecture#architecture-principles)
-   1. [Docker & Development Environment](https://github.com/aelassas/movinin/wiki/Architecture#docker--development-environment)
-   1. [Codebase Overview](https://github.com/aelassas/movinin/wiki/Architecture#codebase-overview)
-   1. [Production Readiness](https://github.com/aelassas/movinin/wiki/Architecture#-production-readiness)
-   1. [Git Pre-commit Checks with Husky](https://github.com/aelassas/movinin/wiki/Architecture#git-pre-commit-checks-with-husky)
-   1. [Continuous Integration (CI)](https://github.com/aelassas/movinin/wiki/Architecture#continuous-integration-ci)
+   1. [Overall Architecture](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#overall-architecture)
+   1. [Technologies Overview](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#technologies-overview)
+   1. [TypeScript Across the Stack](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#typescript-across-the-stack)
+   1. [Platform Highlights](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#platform-highlights)
+   1. [Backend](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#backend)
+   1. [Frontend](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#frontend)
+   1. [Admin Panel](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#admin-panel)
+   1. [Mobile App](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#mobile-app)
+   1. [Shared Packages](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#shared-packages)
+   1. [Architecture Principles](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#architecture-principles)
+   1. [Docker & Development Environment](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#docker--development-environment)
+   1. [Codebase Overview](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#codebase-overview)
+   1. [Production Readiness](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#-production-readiness)
+   1. [Git Pre-commit Checks with Husky](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#git-pre-commit-checks-with-husky)
+   1. [Continuous Integration (CI)](https://github.com/MovidinTeam/Movinin-Plus/wiki/Architecture#continuous-integration-ci)
 
 ## Overall Architecture
 
@@ -285,7 +285,7 @@ Docker Compose manages all services in development mode using a `docker-compose.
 docker compose -f docker-compose.dev.yml up
 ```
 
-For more information, checkout [Docker documentation](https://github.com/aelassas/movinin/wiki/Run-from-Source-(Docker)) for development.
+For more information, checkout [Docker documentation](https://github.com/MovidinTeam/Movinin-Plus/wiki/Run-from-Source-(Docker)) for development.
 
 ### Production (Build & Deploy)
 
@@ -298,7 +298,7 @@ Docker Compose handles orchestration in production using `docker-compose.yml`.
 docker compose -f docker-compose.yml up -d
 ```
 
-For more information, checkout [Docker documentation](https://github.com/aelassas/movinin/wiki/Installing-(Docker)) for production.
+For more information, checkout [Docker documentation](https://github.com/MovidinTeam/Movinin-Plus/wiki/Installing-(Docker)) for production.
 
 ## Codebase Overview
 
@@ -394,7 +394,7 @@ Movin' In uses **GitHub Actions** for automated Continuous Integration (CI), ens
 
 ### Build Workflow
 
-- **File:** [.github/workflows/build.yml](https://github.com/aelassas/movinin/blob/main/.github/workflows/build.yml)
+- **File:** [.github/workflows/build.yml](https://github.com/MovidinTeam/Movinin-Plus/blob/main/.github/workflows/build.yml)
 - **Purpose:** Builds all packages and apps in the monorepo to ensure there are no runtime or dependency errors.
 
 **What it does:**
@@ -406,7 +406,7 @@ This workflow helps maintain consistency and guarantees that the entire project 
 
 ### Test Workflow
 
-- **File:** [.github/workflows/test.yml](https://github.com/aelassas/movinin/blob/main/.github/workflows/test.yml)
+- **File:** [.github/workflows/test.yml](https://github.com/MovidinTeam/Movinin-Plus/blob/main/.github/workflows/test.yml)
 - **Purpose:** Runs all integration tests using Jest.
 
 **What it does:**
