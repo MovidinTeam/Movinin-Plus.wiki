@@ -37,478 +37,456 @@ incrementos funcionales del sistema durante cada Sprint.
 
 ## 3. Construcción del Product Backlog
 
-La implementación inició con la elaboración del Product Backlog del producto, compuesto
-por **63 ítems** (Historias de Usuario y tareas técnicas) asociados a los principales
-módulos del ecosistema Movinin+. Cada ítem fue documentado como un Issue de GitHub con:
+El Product Backlog del proyecto Movinin+ está compuesto exclusivamente por **38
+Historias de Usuario (HU)**, documentadas como Issues de GitHub con:
 
-- Descripción funcional (formato "Como [rol], quiero [acción], para [beneficio]") para
-  las Historias de Usuario.
-- Labels de módulo (`backend`, `frontend`, `mobile`, `client-web`, `admin-panel`,
-  `security`, `devops`, `infrastructure`, `database`, `payments`, `documentation`,
-  `enhancement`, `core`, `setup`, `ci-cd`).
-- Prioridad (`High` / `Medium` / `Low`).
-- Estimación mediante Story Points (campo Size: XS=1, S=2, M=3, L=5).
-- Asignación a un Sprint mediante el campo de iteración del Project (Sprint 0 a Sprint 5).
+- Descripción funcional (formato "Como [rol], quiero [acción], para [beneficio]").
+- Labels de módulo (`admin-panel`, `agency-panel`, `client-web`, `mobile`, `backend`,
+  `security`, `core`, `moderation`, `settings`, `inventory`, `feature`, `booking-core`,
+  `ui-ux`, `notifications`, `search`, `conversion`, `payments`).
+- Estimación mediante Story Points (campo Size: XS=2, S=3, M=5, L=8).
+- Asignación a un Sprint mediante el campo de iteración del Project.
 
-### Detalle del Product Backlog (Historias de Usuario)
+### Detalle del Product Backlog
 
-| HU | Issue | Título | Módulo | Prioridad | Story Points |
-|---|---|---|---|---|---|
-| HU-01 | #76 | Como Administrador, quiero iniciar sesión en un panel seguro para gestionar la plataforma | admin-panel / frontend | High | 3 |
-| HU-02 | #77 | Como Administrador, quiero crear, listar y editar usuarios (Agencias y Clientes) | admin-panel / frontend | High | 2 |
-| HU-03 | #78 | Como Administrador, quiero gestionar (CRUD) la lista de ubicaciones o ciudades | backend / feature / frontend | High | 3 |
-| HU-04 | #80 | Como Agencia, quiero un panel para gestionar mis propios datos y propiedades | admin-panel / frontend | High | 3 |
-| HU-05 | #82 | Como Agencia, quiero crear y listar las propiedades de mi inventario | backend / core / frontend | High | 5 |
-| HU-06 | #83 | Como Agencia, quiero subir y gestionar múltiples imágenes para una propiedad | backend / feature / frontend | High | 3 |
-| HU-07 | #84 | Como Agencia, quiero editar las características, disponibilidad y precio de mis propiedades | backend / feature / frontend | High | 3 |
-| HU-08 | #85 | Como Administrador, quiero poder ver el inventario global de todas las agencias | client-web / frontend | High | 3 |
-| HU-09 | #86 | Como Cliente, quiero una página de inicio con un buscador principal (Ubicación, fechas) | client-web / frontend | High | 3 |
-| HU-10 | #87 | Como Cliente, quiero ver un listado paginado de propiedades disponibles | client-web / frontend | High | 5 |
-| HU-11 | #88 | Como Cliente, quiero filtrar los resultados por características (precio, tipo, disponibilidad) | feature / frontend | High | 3 |
-| HU-12 | #89 | Como Cliente, quiero ver el detalle completo de una propiedad (imágenes, descripción) | client-web / frontend | High | 3 |
-| HU-13 | #90 | Como Cliente, quiero registrarme o iniciar sesión desde la aplicación web | frontend / security | High | 2 |
-| HU-14 | #91 | Como Cliente, quiero un panel "Mi Cuenta" para gestionar mi perfil y preferencias de idioma | feature / frontend | Medium | 2 |
-| HU-15 | #95 | Como Cliente, quiero seleccionar fechas en el detalle de la propiedad y ver el precio | feature / frontend | High | 3 |
-| HU-16 | #96 | Como Cliente, quiero un flujo de Checkout seguro para ingresar mis datos de pago | frontend / payments | High | 5 |
-| HU-17 | #98 | Como Cliente, quiero ver mi historial de reservas y su estado (Pendiente, Pagado, Cancelado) | feature / frontend | High | 3 |
-| HU-18 | #99 | Como Agencia, quiero recibir una notificación por correo cuando se realiza una nueva reserva | backend / enhancement | Medium | 2 |
-| HU-19 | #101 | Como Cliente (Móvil), quiero poder iniciar sesión en mi cuenta desde la app | mobile / security | High | 2 |
-| HU-20 | #102 | Como Cliente (Móvil), quiero usar el buscador y ver la lista de propiedades adaptada a pantallas pequeñas | feature / mobile | High | 5 |
-| HU-21 | #103 | Como Cliente (Móvil), quiero ver los detalles de la propiedad y mi historial de reservas | feature / mobile | High | 3 |
-| HU-22 | #105 | Como Usuario (Móvil), quiero recibir notificaciones push sobre el estado de mis reservas | feature / mobile | High | 2 |
+| HU | Issue | Título | Módulo | Story Points |
+|---|---|---|---|---|
+| US01 | #120 | Como Administrador, quiero iniciar sesión en el panel seguro | admin-panel / security | 5 |
+| US02 | #122 | Como Administrador, quiero recuperar mi contraseña olvidada | admin-panel / security | 3 |
+| US03 | #123 | Como Administrador, quiero cambiar mi contraseña desde el perfil | admin-panel / security | 2 |
+| US04 | #124 | Como Administrador, quiero registrar y activar cuentas de Agencias | admin-panel / core | 5 |
+| US13 | #133 | Como Agencia, quiero iniciar sesión en mi panel privado y ver solo mis datos | agency-panel / security | 5 |
+| US05 | #125 | Como Administrador, quiero listar, editar y suspender Agencias | admin-panel / moderation | 5 |
+| US06 | #126 | Como Administrador, quiero gestionar (CRUD) la lista de Países | admin-panel / settings | 3 |
+| US07 | #127 | Como Administrador, quiero gestionar (CRUD) las Ubicaciones/Ciudades | admin-panel / settings | 3 |
+| US08 | #128 | Como Administrador, quiero listar, editar y suspender cuentas de Clientes | admin-panel / moderation | 5 |
+| US09 | #129 | Como Administrador, quiero ver el inventario global de propiedades de todas las Agencias | admin-panel / inventory | 3 |
+| US14 | #134 | Como Agencia, quiero actualizar mi perfil (logo, nombre, teléfono, descripción) | agency-panel / feature | 3 |
+| US15 | #135 | Como Agencia, quiero crear propiedades con todos sus detalles en mi inventario | agency-panel / inventory | 8 |
+| US16 | #136 | Como Agencia, quiero subir y gestionar múltiples imágenes para una propiedad | agency-panel / inventory | 5 |
+| US17 | #137 | Como Agencia, quiero editar el precio, características y disponibilidad de mis propiedades | agency-panel / inventory | 5 |
+| US10 | #130 | Como Administrador, quiero crear una reserva manualmente desde el panel | admin-panel / booking-core | 5 |
+| US11 | #131 | Como Administrador, quiero gestionar y actualizar el estado de cualquier reserva | admin-panel / booking-core | 5 |
+| US12 | #132 | Como Administrador, quiero ver un calendario visual con todas las reservas | admin-panel / ui-ux | 5 |
+| US18 | #138 | Como Agencia, quiero ver mis reservas activas en un calendario/scheduler | agency-panel / ui-ux | 5 |
+| US19 | #139 | Como Agencia, quiero recibir un correo cuando se confirma una nueva reserva | backend / notifications | 3 |
+| US20 | #140 | Como Cliente, quiero registrarme con email y contraseña en la plataforma | client-web / security | 5 |
+| US21 | #141 | Como Cliente, quiero iniciar sesión en la plataforma web | client-web / security | 3 |
+| US22 | #142 | Como Cliente, quiero recuperar mi contraseña desde el sitio web | client-web / security | 2 |
+| US23 | #143 | Como Cliente, quiero ver una landing page con un buscador de propiedades | client-web / search | 5 |
+| US24 | #144 | Como Cliente, quiero ver un listado paginado de propiedades disponibles | client-web / search | 8 |
+| US25 | #145 | Como Cliente, quiero filtrar los resultados por precio, tipo y características | client-web / search | 5 |
+| US26 | #146 | Como Cliente, quiero ver el detalle completo de una propiedad (imágenes, etc.) | client-web / conversion | 5 |
+| US27 | #147 | Como Cliente, quiero seleccionar fechas y ver el precio total antes de reservar | client-web / conversion | 5 |
+| US28 | #148 | Como Cliente, quiero completar el pago de mi reserva de forma segura | client-web / payments | 8 |
+| US29 | #149 | Como Cliente, quiero ver mi historial de reservas y cancelar una reserva pendiente | booking-core / client-web | 5 |
+| US30 | #150 | Como Cliente, quiero actualizar mi perfil y cambiar el idioma de la interfaz | client-web / feature | 3 |
+| US31 | #151 | Como Cliente (Móvil), quiero iniciar sesión en la app desde mi dispositivo | mobile / security | 3 |
+| US34 | #152 | Como Cliente (Móvil), quiero buscar propiedades por ubicación y fechas | mobile / search | 8 |
+| US33 | #154 | Como Cliente (Móvil), quiero recuperar mi contraseña olvidada desde la app | mobile / security | 2 |
+| US32 | #153 | Como Cliente (Móvil), quiero registrarme con mis datos desde la app | mobile / security | 5 |
+| US35 | #103 | Como Cliente (Móvil), quiero ver los detalles de la propiedad y mi historial de reservas | feature / mobile | 5 |
+| US36 | #101 | Como Cliente (Móvil), quiero completar el pago de mi reserva desde la app | mobile / security | 8 |
+| US37 | #102 | Como Cliente (Móvil), quiero recibir notificaciones push sobre el estado de mis reservas | feature / mobile | 5 |
+| US38 | #105 | Como Cliente (Móvil), quiero gestionar mi perfil y configuración desde la app | feature / mobile | 5 |
 
-**Total de Historias de Usuario: 22 — 70 Story Points.**
-
-### Detalle del Product Backlog (Tareas técnicas e infraestructura)
-
-| Tarea | Issue | Título | Módulo | Prioridad | Story Points |
-|---|---|---|---|---|---|
-| T-01 | #38 | Realizar presentación utilizando GitHub Pages sobre el proyecto elegido (Movinin) | documentation | Medium | 1 |
-| T-02 | #55 | Definir roles Scrum del equipo | documentation | High | 1 |
-| T-03 | #57 | Hacer fork del repositorio Movinin | devops | High | 1 |
-| T-04 | #58 | Levantar Movinin con Docker Compose localmente | devops | Medium | 1 |
-| T-05 | #51 | Documentar stack tecnológico en GitHub Pages | documentation | Low | 1 |
-| T-06 | #63 | Inicializar repositorio y configurar monorepo (Backend, Frontend, Admin) | infrastructure / setup | High | 3 |
-| T-07 | #64 | Configurar pipeline de CI/CD (GitHub Actions) y linter (ESLint) | ci-cd / devops | High | 3 |
-| T-08 | #65 | Diseñar arquitectura de la base de datos (Modelo E-R NoSQL) y levantar cluster en MongoDB | backend / database | High | 3 |
-| T-09 | #66 | Configurar estructura del servidor Express, variables de entorno y conexión a DB | backend / setup | High | 2 |
-| T-10 | #67 | Implementar Docker y Docker Compose para entorno de desarrollo local | devops / infrastructure | Medium | 5 |
-| T-11 | #68 | Configurar bucket de almacenamiento estático (CDN) para imágenes de propiedades | backend / infrastructure | Medium | 2 |
-| T-12 | #69 | Implementar modelos de datos de Usuario (User) y Token en MongoDB | backend / database | High | 2 |
-| T-13 | #70 | Desarrollar endpoints REST para Registro (Sign Up) y encriptación de contraseñas (bcrypt) | backend / security | High | 3 |
-| T-14 | #71 | Implementar sistema de login con JWT y protección de rutas (Middlewares) | backend / core / security | Medium | 3 |
-| T-15 | #72 | Configurar servicio SMTP (Nodemailer) e implementar envío de correos transaccionales | backend / infrastructure | Medium | 3 |
-| T-16 | #73 | Implementar flujo de verificación de cuenta por correo electrónico (Activation link) | backend / security | High | 3 |
-| T-17 | #74 | Implementar flujo de recuperación y reseteo de contraseña | backend / security | Medium | 3 |
-| T-18 | #75 | Implementar endpoints de gestión de perfil (Actualizar datos, Subir/Eliminar avatar) | backend / feature | Medium | 3 |
-| T-19 | #79 | Implementar internacionalización (i18n) base en el panel de administración | enhancement / frontend | Low | 2 |
-| T-20 | #81 | Implementar modelo de datos de Propiedad en MongoDB | backend / database | High | 2 |
-| T-21 | #92 | Implementar modelo de datos de Reservas (Booking) con validación de fechas conflictivas | backend / core | High | 5 |
-| T-22 | #93 | Integrar API de Stripe y configurar webhooks de confirmación de pago | backend / payments | High | 5 |
-| T-23 | #94 | Integrar API de PayPal (opcional/alternativo) como método de pago | backend / payments | Medium | 3 |
-| T-24 | #97 | Implementar lógica de Backend para generar el recibo y enviar confirmación por email | backend / feature | Medium | 2 |
-| T-25 | #61 | Habilitar pipeline CD para despliegue de staging en GitHub Pages (Frontend) | devops | High | 1 |
-| T-26 | #52 | Documentar guía de instalación local en Wiki | documentation | — | 1 |
-| T-27 | #54 | Documentar módulos y componentes en GitHub Wiki | documentation | — | 1 |
-| T-28 | #53 | Documentar arquitectura de software en Wiki | documentation | — | 2 |
-| T-29 | #48 | Bug: bloqueo del pipeline (timeout) por incompatibilidad de mocks ESM y promesas | devops / bug | High | 1 |
-| T-30 | #50 | Bug: fallo en el pipeline por errores de formato de ESLint (saltos de línea innecesarios) | devops / bug | High | 1 |
-| T-31 | #60 | Bug: configurar permisos de escritura en Actions para resolver bloqueos de Git (Error 128) | devops / bug | Medium | 1 |
-| T-32 | #56 | Research: fallos en la ejecución de los workflows CI iniciales (doc, build, Unit Testing) tras el fork | devops / help wanted | High | 3 |
-| T-33 | #100 | Inicializar proyecto con Expo, React Native y configurar navegación (React Navigation) | mobile / setup | High | 3 |
-| T-34 | #104 | Configurar Expo Push Notifications e integrarlas con el Backend (Modelo PushToken) | backend / mobile | High | 3 |
-| T-35 | #106 | Auditar seguridad (CORS, Rate Limiting, sanitización de inputs contra XSS/NoSQL Injection) | backend / security | High | 3 |
-| T-36 | #107 | Integrar Sentry para monitoreo de errores en producción (Backend y Frontends) | devops / infrastructure | Medium | 2 |
-| T-37 | #108 | Configurar despliegue de Base de Datos en producción (MongoDB Atlas - Tier Producción) | database / devops | High | 2 |
-| T-38 | #109 | Desplegar servicios Frontend (Web y Admin) en Vercel o Netlify | devops / frontend | High | 3 |
-| T-39 | #110 | Desplegar servidor Node.js/Express en plataforma de alojamiento (Render, Heroku, AWS o DigitalOcean) | backend / devops | High | 3 |
-| T-40 | #111 | Configurar dominios personalizados y certificados SSL (HTTPS) | devops / infrastructure | Medium | 2 |
-| T-41 | #112 | Escribir documentación final técnica en GitHub (README.md) y Wiki | documentation | Low | 2 |
-
-**Total de tareas técnicas: 41 — 94 Story Points.**
-
-**Total del Product Backlog: 63 ítems — 164 Story Points.**
+**Total del Product Backlog: 38 Historias de Usuario — 178 Story Points.**
 
 A continuación, una breve nota funcional de cada Historia de Usuario:
 
-- **HU-01 (Login admin):** acceso seguro al panel de administración para gestionar la
-  plataforma global.
-- **HU-02 (Gestión de usuarios):** alta, listado y edición de cuentas de Agencias y
-  Clientes desde el panel admin.
-- **HU-03 (CRUD ubicaciones):** administración de la lista jerárquica de ubicaciones y
-  ciudades del sistema.
-- **HU-04 (Panel de Agencia):** espacio propio de cada Agencia para gestionar sus datos y
-  propiedades.
-- **HU-05 (Inventario de Agencia):** alta y listado de propiedades pertenecientes a una
-  Agencia.
-- **HU-06 (Galería de imágenes):** carga y gestión de múltiples imágenes por propiedad.
-- **HU-07 (Edición de propiedad):** actualización de características, disponibilidad y
-  precio de una propiedad ya creada.
-- **HU-08 (Inventario global):** vista consolidada para el Administrador de todas las
-  propiedades de todas las Agencias.
-- **HU-09 (Home con buscador):** página de inicio con buscador principal por ubicación y
-  fechas.
-- **HU-10 (Listado paginado):** resultados de búsqueda de propiedades con paginación.
-- **HU-11 (Filtros):** refinamiento de resultados por precio, tipo y disponibilidad.
-- **HU-12 (Detalle de propiedad):** vista ampliada con imágenes y descripción completa.
-- **HU-13 (Registro/login web):** alta y autenticación de Clientes desde la web.
-- **HU-14 (Mi Cuenta):** panel de perfil con gestión de datos personales e idioma.
-- **HU-15 (Selección de fechas y precio):** cálculo dinámico del costo de alquiler según
-  las fechas elegidas.
-- **HU-16 (Checkout):** flujo de pago seguro para completar la reserva.
-- **HU-17 (Historial de reservas):** consulta de reservas pasadas y su estado.
-- **HU-18 (Notificación a Agencia):** aviso automático por correo ante una nueva reserva.
-- **HU-19 (Login móvil):** autenticación de Clientes desde la app móvil.
-- **HU-20 (Buscador móvil):** búsqueda y listado de propiedades adaptado a pantallas
-  pequeñas.
-- **HU-21 (Detalle y reservas móvil):** vista de detalle de propiedad e historial de
-  reservas en la app.
-- **HU-22 (Notificaciones push):** alertas push sobre el estado de las reservas del
-  Cliente.
+- **US01–US04, US13 (Acceso y cuentas iniciales):** autenticación del Administrador y de
+  la Agencia, recuperación y cambio de contraseña, y registro/activación de cuentas de
+  Agencias por parte del Administrador.
+- **US05–US09, US14–US17 (Gestión administrativa y de inventario):** moderación de
+  Agencias y Clientes desde el panel admin, configuración de países y ubicaciones,
+  visibilidad del inventario global, y gestión completa del perfil e inventario de
+  propiedades por parte de cada Agencia (alta, imágenes, precio y disponibilidad).
+- **US10–US12, US18–US19 (Gestión de reservas back-office):** creación y administración
+  manual de reservas desde el panel admin, calendario visual de reservas tanto para el
+  Administrador como para la Agencia, y notificación por correo a la Agencia ante una
+  nueva reserva confirmada.
+- **US20–US30 (Experiencia web del Cliente):** registro, login y recuperación de
+  contraseña en la web, landing con buscador, listado paginado y filtrado de propiedades,
+  detalle de propiedad, selección de fechas con cálculo de precio, pago seguro, historial
+  y cancelación de reservas, y gestión de perfil/idioma.
+- **US31–US38 (Experiencia móvil del Cliente):** réplica completa del flujo del Cliente
+  en la app móvil: registro, login, recuperación de contraseña, búsqueda por ubicación y
+  fechas, detalle de propiedad e historial, pago de reserva, notificaciones push y gestión
+  de perfil.
 
 ## 4. Planificación de Sprints
 
 Una vez priorizado el Product Backlog, se realizó el Sprint Planning para distribuir las
-22 Historias de Usuario y las 41 tareas técnicas en seis iteraciones, agrupándolas por
-dependencia técnica y valor de negocio incremental.
+38 Historias de Usuario en cinco iteraciones quincenales, agrupándolas por dependencia
+funcional y valor de negocio incremental: primero los accesos y cuentas base, luego la
+gestión administrativa y de inventario, después las reservas desde el back-office, a
+continuación toda la experiencia web del Cliente, y finalmente la réplica móvil.
 
-### Sprint 0 — Fundación del Proyecto
+### Sprint 1 — Accesos y Cuentas Base
 
-**Período:** 28 Abr – 13 May
-**Objetivo:** Seleccionar y analizar el producto open source base (Movinin), configurar
-el entorno de trabajo y definir los roles del equipo.
+**Período:** 10 May – 23 May
 
-**Descripción:** Sprint de preparación que estableció la infraestructura mínima del
-equipo: fork del repositorio, definición de roles Scrum, validación del entorno local con
-Docker Compose y documentación inicial del stack en GitHub Pages.
+#### Sprint Backlog
 
-**Tareas incluidas:** #38, #55, #57, #58, #51.
-**Story Points:** 5
-**Resultado esperado:** Plan de proyecto aprobado, entorno local funcionando, roles del
-equipo definidos.
+| HU | Issue | Título | Size | Story Points |
+|---|---|---|---|---|
+| US01 | #120 | Como Administrador, quiero iniciar sesión en el panel seguro | M | 5 |
+| US02 | #122 | Como Administrador, quiero recuperar mi contraseña olvidada | S | 3 |
+| US03 | #123 | Como Administrador, quiero cambiar mi contraseña desde el perfil | XS | 2 |
+| US04 | #124 | Como Administrador, quiero registrar y activar cuentas de Agencias | M | 5 |
+| US13 | #133 | Como Agencia, quiero iniciar sesión en mi panel privado y ver solo mis datos | M | 5 |
 
-### Sprint 1 — Infraestructura Base y Autenticación
+**Total Sprint 1: 5 Historias de Usuario — 20 Story Points.**
 
-**Período:** 14 May – 27 May
-**Objetivo:** Construir la base técnica del monorepo (backend, frontend, admin) e
-implementar el sistema completo de autenticación.
+#### Sprint Planning
 
-**Descripción:** Sobre el entorno validado en el Sprint 0, este sprint construyó la
-columna vertebral técnica del proyecto: arquitectura de base de datos, servidor Express,
-pipeline de CI/CD, y todo el flujo de autenticación (registro, login con JWT,
-verificación por correo, recuperación de contraseña, gestión de perfil). También se
-resolvieron los primeros bloqueos del pipeline de CI (mocks ESM y formato ESLint) y se
-documentó la wiki inicial del proyecto.
+Se priorizó este conjunto de Historias de Usuario por ser la base de acceso de todo el
+sistema: sin autenticación de Administrador ni de Agencia, ningún otro módulo
+administrativo o de inventario podía construirse ni probarse. Se seleccionaron US01 a
+US04 (ciclo completo de acceso del Administrador, incluyendo recuperación y cambio de
+contraseña) junto con US13 (acceso aislado por Agencia), dejando fuera de este sprint el
+acceso del Cliente final, que depende de un catálogo de propiedades que todavía no
+existe.
 
-**Tareas e historias incluidas:** #63, #64, #65, #66, #67, #68, #69, #70, #71, #72, #73,
-#74, #75, #48, #50, #52, #53, #54, #60, #56.
-**Story Points:** 48
-**Resultado esperado:** Backend con autenticación completa (JWT, verificación de cuenta,
-recuperación de contraseña), pipeline de CI/CD estable, wiki técnica documentada.
+#### Daily Scrum
 
-### Sprint 2 — Gestión de Agencias y Propiedades
+El seguimiento diario se centró en el avance del modelo de autenticación compartido entre
+Administrador y Agencia, verificando que el aislamiento de datos de US13 (cada Agencia
+solo ve los suyos) no introdujera fugas de información hacia el panel de Administrador.
+Se registró el avance de cada Historia moviéndola entre los estados Sprint Backlog → In
+progress → In review → Done a medida que se completaban login, recuperación y cambio de
+contraseña.
 
-**Período:** 28 May – 10 Jun
-**Objetivo:** Habilitar el panel de Administrador y el panel de Agencia para la gestión
-completa del catálogo de propiedades, y estabilizar el despliegue continuo.
+#### Sprint Review
 
-**Descripción:** Con la autenticación ya operativa, este sprint construyó los paneles de
-gestión: el Administrador puede iniciar sesión y administrar usuarios y ubicaciones, y
-cada Agencia obtiene su propio panel para crear, editar y gestionar imágenes de sus
-propiedades. En paralelo se resolvió el bloqueo crítico del pipeline (Timeout por
-incompatibilidad de mocks) y se habilitó el despliegue continuo de staging en GitHub
-Pages, condición necesaria antes de exponer el catálogo a los clientes en el sprint
-siguiente.
+Al cierre del sprint se validó el incremento entregado: un Administrador podía iniciar
+sesión, recuperar y cambiar su contraseña, y registrar/activar una cuenta de Agencia; y
+esa Agencia podía iniciar sesión en un panel propio viendo únicamente sus datos. Se
+verificó el aislamiento de datos entre Agencias como criterio de aceptación central de
+US13.
 
-**Tareas e historias incluidas:** #76, #77, #78, #79, #80, #81, #82, #83, #84, #61.
-**Story Points:** 27
-**Resultado esperado:** Panel de Administrador funcional (usuarios, ubicaciones), panel
-de Agencia funcional (alta, edición e imágenes de propiedades), pipeline de CI/CD
-estabilizado con despliegue continuo a staging.
+#### Sprint Retrospective
 
-### Sprint 3 — Experiencia de Compra y Pagos
+Se documentó que, al ser la primera iteración funcional del proyecto, el mayor riesgo
+identificado fue la reutilización de lógica de autenticación entre los dos roles
+(Administrador y Agencia) sin duplicar código; se acordó mantener un módulo de seguridad
+compartido como base para los accesos de Cliente que se construirían en sprints
+posteriores.
 
-**Período:** 11 Jun – 24 Jun
-**Objetivo:** Completar el flujo de cara al Cliente: descubrimiento de propiedades,
-checkout, pago y gestión de cuenta.
+### Sprint 2 — Gestión Administrativa e Inventario de Agencias
 
-**Descripción:** Este es el sprint de mayor alcance del proyecto: conecta el catálogo de
-propiedades ya construido (Sprint 2) con todo el recorrido del Cliente final. Se
-implementa el registro/login web, la home con buscador, el listado paginado y filtrado de
-propiedades, el detalle completo de cada propiedad, la selección de fechas con cálculo de
-precio, el modelo de datos de Reservas con validación de conflictos, el Checkout, la
-integración con Stripe y PayPal, la generación de recibo y confirmación por correo, la
-notificación a la Agencia ante una nueva reserva, el historial de reservas del Cliente, y
-el panel "Mi Cuenta".
+**Período:** 24 May – 06 Jun
 
-**Historias y tareas incluidas:** #85, #86, #87, #88, #89, #90, #91, #92, #93, #94, #95,
-#96, #97, #98, #99.
-**Story Points:** 49
-**Resultado esperado:** Flujo de compra funcional de principio a fin: búsqueda, detalle,
-selección de fechas, checkout, pago (Stripe/PayPal), confirmación por correo al Cliente y
-a la Agencia, historial de reservas y panel de cuenta operativo.
+#### Sprint Backlog
 
-### Sprint 4 — Aplicación Móvil
+| HU | Issue | Título | Size | Story Points |
+|---|---|---|---|---|
+| US05 | #125 | Como Administrador, quiero listar, editar y suspender Agencias | M | 5 |
+| US06 | #126 | Como Administrador, quiero gestionar (CRUD) la lista de Países | S | 3 |
+| US07 | #127 | Como Administrador, quiero gestionar (CRUD) las Ubicaciones/Ciudades | S | 3 |
+| US08 | #128 | Como Administrador, quiero listar, editar y suspender cuentas de Clientes | M | 5 |
+| US09 | #129 | Como Administrador, quiero ver el inventario global de propiedades de todas las Agencias | S | 3 |
+| US14 | #134 | Como Agencia, quiero actualizar mi perfil (logo, nombre, teléfono, descripción) | S | 3 |
+| US15 | #135 | Como Agencia, quiero crear propiedades con todos sus detalles en mi inventario | L | 8 |
+| US16 | #136 | Como Agencia, quiero subir y gestionar múltiples imágenes para una propiedad | M | 5 |
+| US17 | #137 | Como Agencia, quiero editar el precio, características y disponibilidad de mis propiedades | M | 5 |
 
-**Período:** 25 Jun – 08 Jul
-**Objetivo:** Llevar el flujo principal del Cliente (login, búsqueda, detalle, reservas y
-notificaciones) a una aplicación móvil nativa.
+**Total Sprint 2: 9 Historias de Usuario — 40 Story Points.**
 
-**Descripción:** Con el flujo web completo (Sprint 3), este sprint replica la experiencia
-del Cliente en una app móvil construida con Expo y React Native: inicialización del
-proyecto y navegación, login, buscador y listado de propiedades adaptado a pantallas
-pequeñas, detalle de propiedad e historial de reservas, y notificaciones push sobre el
-estado de las reservas integradas con el backend. En paralelo se refuerza la seguridad
-del backend y se prepara la infraestructura de producción.
+#### Sprint Planning
 
-**Historias y tareas incluidas:** #100, #101, #102, #103, #104, #105, #106, #107, #108.
-**Story Points:** 25
-**Resultado esperado:** App móvil funcional (iOS/Android vía Expo) con login, búsqueda,
-detalle de propiedad, historial de reservas y notificaciones push; backend auditado en
-seguridad, monitoreado con Sentry y base de datos de producción configurada en MongoDB
-Atlas.
+Con el acceso ya resuelto en el Sprint 1, este sprint se enfocó en dotar de contenido al
+sistema: por un lado, las herramientas de moderación y configuración del Administrador
+(Agencias, Clientes, países, ubicaciones e inventario global); por otro, el flujo
+completo de la Agencia para poblar su propio catálogo (perfil, alta de propiedades,
+imágenes y edición). Se priorizó US15 (alta de propiedades) como historia central, dado
+que ninguna funcionalidad de búsqueda o reserva en sprints posteriores podía probarse sin
+datos reales de propiedades.
 
-### Sprint 5 — Despliegue a Producción y Documentación Final
+#### Daily Scrum
 
-**Período:** 09 Jul – 22 Jul
-**Objetivo:** Desplegar el sistema completo a producción y cerrar la documentación
-técnica final del proyecto.
+Al ser el sprint con mayor carga (40 SP, el más alto de todo el proyecto), el seguimiento
+diario priorizó detectar cuellos de botella entre la creación de propiedades (US15) y la
+gestión de imágenes (US16), ya que ambas historias dependían del mismo modelo de datos de
+Propiedad. Se monitoreó de cerca el avance de US09 (inventario global) por ser la
+historia que consume directamente los datos creados en US15.
 
-**Descripción:** Último sprint del roadmap. Con todos los módulos funcionales
-(web, admin, mobile, backend) ya completados en los sprints anteriores, este sprint se
-enfoca exclusivamente en llevar el sistema a un entorno de producción real: despliegue de
-los frontends en Vercel o Netlify, despliegue del backend en una plataforma de
-alojamiento, configuración de dominio propio con certificados SSL, y la redacción de la
-documentación técnica final en el README y la Wiki del repositorio.
+#### Sprint Review
 
-**Tareas incluidas:** #109, #110, #111, #112.
-**Story Points:** 10
-**Resultado esperado:** Sistema completo (web, admin, backend) accesible públicamente
-mediante dominio propio con HTTPS, y documentación técnica final publicada.
+Se validó que una Agencia pudiera completar el ciclo real de alta de una propiedad con
+imágenes y disponibilidad, y que esos datos aparecieran correctamente reflejados en el
+inventario global del Administrador (US09), confirmando la integración entre ambos roles
+antes de declarar el incremento como entregado. También se revisó que la suspensión de
+Agencias (US05) y Clientes (US08) no afectara datos ya creados por cuentas activas.
+
+#### Sprint Retrospective
+
+Se identificó que la concentración de 40 Story Points en un solo sprint generó más carga
+de la planificada, especialmente por la complejidad de US15 (Size L); como mejora para
+sprints siguientes se acordó vigilar con más atención el total de SP por iteración y
+evitar agrupar más de una historia de Size L por sprint salvo que el resto de la carga sea
+baja.
+
+### Sprint 3 — Gestión de Reservas (Back-office)
+
+**Período:** 07 Jun – 20 Jun
+
+#### Sprint Backlog
+
+| HU | Issue | Título | Size | Story Points |
+|---|---|---|---|---|
+| US10 | #130 | Como Administrador, quiero crear una reserva manualmente desde el panel | M | 5 |
+| US11 | #131 | Como Administrador, quiero gestionar y actualizar el estado de cualquier reserva | M | 5 |
+| US12 | #132 | Como Administrador, quiero ver un calendario visual con todas las reservas | M | 5 |
+| US18 | #138 | Como Agencia, quiero ver mis reservas activas en un calendario/scheduler | M | 5 |
+| US19 | #139 | Como Agencia, quiero recibir un correo cuando se confirma una nueva reserva | S | 3 |
+
+**Total Sprint 3: 5 Historias de Usuario — 23 Story Points.**
+
+#### Sprint Planning
+
+Con el inventario de propiedades ya disponible (Sprint 2), este sprint introdujo el
+concepto de Reserva desde el back-office, antes de exponerlo al Cliente final en el
+Sprint 4. Se priorizó la creación y gestión manual de reservas por el Administrador
+(US10, US11) como base del modelo de datos de Reservas, seguido de las vistas de
+calendario para Administrador y Agencia (US12, US18) y la notificación automática a la
+Agencia (US19), que cierra el ciclo de comunicación back-office antes de abrir el flujo
+público.
+
+#### Daily Scrum
+
+El seguimiento diario verificó que el modelo de datos de Reservas creado para US10
+soportara correctamente los distintos estados gestionados en US11 (pendiente,
+confirmada, cancelada), y que ambas vistas de calendario (US12, US18) consumieran ese
+mismo modelo sin duplicar lógica entre el panel de Administrador y el de Agencia.
+
+#### Sprint Review
+
+Se validó el ciclo completo de una reserva creada manualmente por el Administrador: que
+cambiara de estado correctamente (US11), que apareciera en ambos calendarios visuales
+(US12 y US18), y que la Agencia recibiera la notificación por correo (US19) al momento de
+la confirmación.
+
+#### Sprint Retrospective
+
+Se documentó que construir el modelo de Reservas desde el back-office (antes de la
+versión pública del Cliente) permitió validar la lógica de estados y conflictos de fechas
+con un menor riesgo, ya que los datos de prueba eran controlados directamente por el
+equipo a través del panel de Administrador; se acordó mantener este mismo modelo de datos
+sin modificaciones para el flujo de Cliente en el Sprint 4.
+
+### Sprint 4 — Experiencia Web del Cliente
+
+**Período:** 21 Jun – 04 Jul
+
+#### Sprint Backlog
+
+| HU | Issue | Título | Size | Story Points |
+|---|---|---|---|---|
+| US20 | #140 | Como Cliente, quiero registrarme con email y contraseña en la plataforma | M | 5 |
+| US21 | #141 | Como Cliente, quiero iniciar sesión en la plataforma web | S | 3 |
+| US22 | #142 | Como Cliente, quiero recuperar mi contraseña desde el sitio web | XS | 2 |
+| US23 | #143 | Como Cliente, quiero ver una landing page con un buscador de propiedades | M | 5 |
+| US24 | #144 | Como Cliente, quiero ver un listado paginado de propiedades disponibles | L | 8 |
+| US25 | #145 | Como Cliente, quiero filtrar los resultados por precio, tipo y características | M | 5 |
+| US26 | #146 | Como Cliente, quiero ver el detalle completo de una propiedad (imágenes, etc.) | M | 5 |
+| US27 | #147 | Como Cliente, quiero seleccionar fechas y ver el precio total antes de reservar | M | 5 |
+| US28 | #148 | Como Cliente, quiero completar el pago de mi reserva de forma segura | L | 8 |
+| US29 | #149 | Como Cliente, quiero ver mi historial de reservas y cancelar una reserva pendiente | M | 5 |
+| US30 | #150 | Como Cliente, quiero actualizar mi perfil y cambiar el idioma de la interfaz | S | 3 |
+
+**Total Sprint 4: 11 Historias de Usuario — 54 Story Points.**
+
+#### Sprint Planning
+
+Este es el sprint de mayor alcance del proyecto (54 SP, 11 historias). Con el inventario
+(Sprint 2) y el modelo de Reservas (Sprint 3) ya construidos y validados, se planificó el
+recorrido completo del Cliente final en la web: acceso (US20-US22), descubrimiento
+(US23-US26), reserva (US27-US28) y gestión posterior (US29-US30). Se decidió mantener
+todas las historias del recorrido del Cliente en un mismo sprint para poder validar el
+flujo de extremo a extremo como un único incremento coherente, en lugar de fragmentarlo
+en iteraciones distintas.
+
+#### Daily Scrum
+
+Dada la carga del sprint, el seguimiento diario se organizó por sub-flujo: acceso,
+búsqueda y pago, vigilando especialmente la dependencia entre US27 (selección de fechas y
+precio) y US28 (pago), ya que el monto a cobrar en el pago depende directamente del
+cálculo de precio resuelto en la historia anterior. También se dio seguimiento cercano a
+US24 (listado paginado, Size L) por ser la historia de mayor complejidad de búsqueda.
+
+#### Sprint Review
+
+Se revisó el flujo completo de un Cliente nuevo: registro, login, búsqueda en la landing,
+filtrado de resultados, visualización del detalle de una propiedad, selección de fechas
+con el precio correcto, pago seguro de la reserva, y verificación de que esa reserva
+apareciera en su historial (US29) y respetara el idioma configurado en su perfil (US30).
+
+#### Sprint Retrospective
+
+Se identificó que este sprint, al concentrar 54 Story Points (el valor más alto de las
+cinco iteraciones), habría sido más manejable dividido en dos sprints (por ejemplo,
+acceso+búsqueda en uno y reserva+pago en otro); se documentó como aprendizaje para la
+planificación del Sprint 5, donde se decidió mantener un volumen más moderado de Story
+Points por sprint.
+
+### Sprint 5 — Experiencia Móvil del Cliente
+
+**Período:** 05 Jul – 18 Jul
+
+#### Sprint Backlog
+
+| HU | Issue | Título | Size | Story Points |
+|---|---|---|---|---|
+| US31 | #151 | Como Cliente (Móvil), quiero iniciar sesión en la app desde mi dispositivo | S | 3 |
+| US32 | #153 | Como Cliente (Móvil), quiero registrarme con mis datos desde la app | M | 5 |
+| US33 | #154 | Como Cliente (Móvil), quiero recuperar mi contraseña olvidada desde la app | S | 2 |
+| US34 | #152 | Como Cliente (Móvil), quiero buscar propiedades por ubicación y fechas | L | 8 |
+| US35 | #103 | Como Cliente (Móvil), quiero ver los detalles de la propiedad y mi historial de reservas | M | 5 |
+| US36 | #101 | Como Cliente (Móvil), quiero completar el pago de mi reserva desde la app | L | 8 |
+| US37 | #102 | Como Cliente (Móvil), quiero recibir notificaciones push sobre el estado de mis reservas | M | 5 |
+| US38 | #105 | Como Cliente (Móvil), quiero gestionar mi perfil y configuración desde la app | M | 5 |
+
+**Total Sprint 5: 8 Historias de Usuario — 41 Story Points.**
+
+#### Sprint Planning
+
+Último sprint del roadmap. Con toda la experiencia del Cliente ya validada en la web
+(Sprint 4), se planificó su réplica completa en la aplicación móvil: acceso (US31-US33),
+búsqueda (US34), detalle e historial (US35), pago (US36), notificaciones push (US37) y
+gestión de perfil (US38). Se priorizó reutilizar la misma lógica de negocio del backend
+ya probada en la web, enfocando el esfuerzo del sprint en la capa de interfaz móvil y en
+la integración de notificaciones push, exclusiva de este canal.
+
+#### Daily Scrum
+
+El seguimiento diario se centró en verificar que cada historia móvil consumiera
+correctamente los mismos endpoints ya validados en el Sprint 4, evitando reimplementar
+lógica de negocio en el cliente móvil. Se dio atención particular a US36 (pago desde la
+app, Size L) por ser la historia de mayor riesgo al involucrar un flujo de pago en un
+entorno móvil, y a US37 (notificaciones push) por depender de la integración con el
+servicio de notificaciones del dispositivo.
+
+#### Sprint Review
+
+Se validó que un Cliente pudiera completar desde la app el mismo recorrido ya disponible
+en la web: registro, login, búsqueda por ubicación y fechas, ver detalle y reservar con
+pago seguro, recibir una notificación push sobre el estado de su reserva, y gestionar su
+perfil. Se cerró el sprint confirmando paridad funcional entre la experiencia web y móvil
+del Cliente.
+
+#### Sprint Retrospective
+
+Se documentó que reutilizar la lógica de negocio ya construida y probada en la web
+(Sprint 4) redujo considerablemente el riesgo de este sprint a pesar de tener una carga
+similar (41 SP); se concluyó que separar primero la experiencia web y luego su réplica
+móvil, en lugar de construir ambas en paralelo, fue una decisión de planificación
+acertada para todo el proyecto.
 
 ### Resumen de Sprints
 
-| Sprint | Período | Issues incluidas | Story Points |
+| Sprint | Período | Historias incluidas | Story Points |
 |---|---|---|---|
-| Sprint 0 | 28 Abr – 13 May | #38, #51, #55, #57, #58 | 5 |
-| Sprint 1 | 14 May – 27 May | #48, #50, #52, #53, #54, #56, #60, #63–#75 | 48 |
-| Sprint 2 | 28 May – 10 Jun | #61, #76–#84 | 27 |
-| Sprint 3 | 11 Jun – 24 Jun | #85–#99 | 49 |
-| Sprint 4 | 25 Jun – 08 Jul | #100–#108 | 25 |
-| Sprint 5 | 09 Jul – 22 Jul | #109–#112 | 10 |
-| **Total** | | **63 issues** | **164** |
+| Sprint 1 | 10 May – 23 May | US01, US02, US03, US04, US13 | 20 |
+| Sprint 2 | 24 May – 06 Jun | US05–US09, US14–US17 | 40 |
+| Sprint 3 | 07 Jun – 20 Jun | US10, US11, US12, US18, US19 | 23 |
+| Sprint 4 | 21 Jun – 04 Jul | US20–US30 | 54 |
+| Sprint 5 | 05 Jul – 18 Jul | US31–US38 | 41 |
+| **Total** | | **38 Historias de Usuario** | **178** |
 
-## 5. Gestión del Sprint Backlog
+## 5. Implementación de los Artefactos Scrum
 
-Durante cada Sprint, las Historias de Usuario seleccionadas fueron descompuestas en
-tareas técnicas específicas dentro de GitHub Projects. Cada tarea incluyó:
+**Product Backlog.** Representó el conjunto completo de 38 Historias de Usuario del
+proyecto Movinin+, organizado y gestionado como Issues dentro de GitHub, totalizando 178
+Story Points.
 
-- Tamaño relativo (XS, S, M, L).
-- Estimación en Story Points (equivalente a horas de esfuerzo relativo).
-- Prioridad (`High`, `Medium`, `Low`).
-- Tipo (`Task`, `User Story`, `Bug`, `Research`).
-- Asignación a uno o más integrantes del equipo (campo Assignees).
-
-Esta descomposición permitió realizar un seguimiento detallado del trabajo en equipo,
-manteniendo cada tarea visible en el tablero del Sprint correspondiente.
-
-### Sprint 3 — Tareas del Sprint con mayor carga (Experiencia de Compra y Pagos)
-
-| ID | Issue | Tarea | Size | Priority | Tipo |
-|---|---|---|---|---|---|
-| T3-01 | #85 | Inventario global de todas las agencias | M | High | User Story |
-| T3-02 | #86 | Página de inicio con buscador principal | M | High | User Story |
-| T3-03 | #87 | Listado paginado de propiedades disponibles | L | High | User Story |
-| T3-04 | #88 | Filtrar resultados por características | M | High | User Story |
-| T3-05 | #89 | Detalle completo de propiedad | M | High | User Story |
-| T3-06 | #90 | Registro/login desde la aplicación web | S | High | User Story |
-| T3-07 | #91 | Panel "Mi Cuenta" | S | Medium | User Story |
-| T3-08 | #92 | Modelo de datos de Reservas (Booking) con validación de conflictos | L | High | Task |
-| T3-09 | #93 | Integrar API de Stripe y webhooks de confirmación | L | High | Task |
-| T3-10 | #94 | Integrar API de PayPal | M | Medium | Task |
-| T3-11 | #95 | Selección de fechas y cálculo de precio | M | High | User Story |
-| T3-12 | #96 | Flujo de Checkout seguro | L | High | User Story |
-| T3-13 | #97 | Lógica de backend para recibo y confirmación por email | S | Medium | Task |
-| T3-14 | #98 | Historial de reservas y su estado | M | High | User Story |
-| T3-15 | #99 | Notificación a la Agencia por nueva reserva | S | Medium | User Story |
-
-### Sprint 4 — Tareas del Sprint (Aplicación Móvil)
-
-| ID | Issue | Tarea | Size | Priority | Tipo |
-|---|---|---|---|---|---|
-| T4-01 | #100 | Inicializar proyecto con Expo, React Native y navegación | M | High | Task |
-| T4-02 | #101 | Login móvil | S | — | User Story |
-| T4-03 | #102 | Buscador y listado responsivo de propiedades | L | — | User Story |
-| T4-04 | #103 | Detalle de propiedad e historial de reservas (móvil) | M | — | User Story |
-| T4-05 | #104 | Configurar Expo Push Notifications con el backend | M | High | Task |
-| T4-06 | #105 | Notificaciones push de estado de reserva | S | — | User Story |
-| T4-07 | #106 | Auditar seguridad (CORS, Rate Limiting, sanitización) | M | High | Task |
-| T4-08 | #107 | Integrar Sentry en backend y frontends | S | Medium | Task |
-| T4-09 | #108 | Configurar MongoDB Atlas (Tier Producción) | S | High | Task |
-
-## 6. Implementación de los Artefactos Scrum
-
-**Product Backlog.** Representó el conjunto completo de 63 ítems (22 Historias de Usuario
-y 41 tareas técnicas) del proyecto Movinin+, organizado y gestionado como Issues dentro
-de GitHub, con labels de módulo, prioridad y estimación, totalizando 164 Story Points.
-
-**Sprint Backlog.** Cada Sprint Backlog estuvo conformado por las Historias de Usuario
-seleccionadas para la iteración y sus respectivas tareas técnicas, visibles en las
-columnas "Sprint Backlog" e "In progress" del tablero de GitHub Projects.
+**Sprint Backlog.** Cada uno de los cinco Sprints contó con su propio Sprint Backlog,
+compuesto únicamente por las Historias de Usuario seleccionadas para esa iteración,
+visibles en la columna "Sprint Backlog" del tablero de GitHub Projects y detalladas
+individualmente en la sección 4 de este documento.
 
 **Incremento.** Al finalizar cada Sprint se generó un incremento potencialmente
-entregable: al cierre del Sprint 2 las Agencias podían gestionar su inventario completo
-de propiedades; al cierre del Sprint 3 el Cliente podía completar una reserva de
-principio a fin (búsqueda, checkout, pago y notificación); y al cierre del Sprint 5 el
-sistema completo (web, admin, backend) quedó desplegado y accesible públicamente en
-producción.
+entregable: al cierre del Sprint 2, las Agencias podían gestionar su inventario completo
+de propiedades; al cierre del Sprint 3, el back-office podía administrar reservas de
+principio a fin; al cierre del Sprint 4, el Cliente podía completar una reserva real desde
+la web; y al cierre del Sprint 5, ese mismo recorrido quedó disponible también desde la
+aplicación móvil.
 
-## 7. Implementación de los Eventos Scrum
-
-**Sprint Planning.** Al inicio de cada Sprint se seleccionaron las Historias de Usuario y
-tareas técnicas de mayor prioridad y valor de negocio, siguiendo un criterio de
-dependencia funcional claro: primero la infraestructura y autenticación (Sprint 1, 48
-SP), luego la gestión de Agencias y propiedades (Sprint 2, 27 SP) como prerrequisito del
-catálogo, después la experiencia de compra del Cliente (Sprint 3, 49 SP) que consume ese
-catálogo, posteriormente la réplica móvil de esa misma experiencia (Sprint 4, 25 SP), y
-finalmente el despliegue a producción (Sprint 5, 10 SP). Para cada selección se ponderó
-la capacidad del equipo frente a la suma de Story Points del Sprint y la complejidad
-relativa de cada tarea (tamaño XS a L), priorizando siempre que una Historia de Usuario no
-quedara planificada antes que la tarea técnica de la que dependía funcionalmente —por
-ejemplo, el modelo de Reservas (#92) se planificó en el mismo Sprint que el Checkout (#96)
-y no después, precisamente para no bloquear su desarrollo.
-
-**Daily Scrum.** Las reuniones diarias fueron simuladas mediante la actualización
-continua de los items del tablero de GitHub Projects. En lugar de una simple revisión
-genérica de "lo hecho y lo pendiente", el seguimiento se centró en mover cada Issue entre
-los estados reales del Kanban (Product Backlog → Sprint Backlog → In progress → In
-review → Done) a medida que avanzaba el trabajo, lo que dejó evidencia concreta de
-bloqueos puntuales y su resolución, por ejemplo:
-
-- El bloqueo del pipeline de CI por incompatibilidad de mocks ESM (#48) y los fallos de
-  formato de ESLint (#50), ambos detectados durante el Sprint 1 y resueltos antes de
-  iniciar el Sprint 2.
-- El error de permisos de escritura en Actions (Error 128, #60), que bloqueaba los
-  workflows de CI y se resolvió dentro del mismo Sprint 1.
-- La investigación abierta sobre fallos en los workflows iniciales de CI tras el fork del
-  repositorio (#56, label `Research`), que requirió un seguimiento diario más cercano por
-  tratarse de una tarea de diagnóstico y no de implementación directa.
-
-**Sprint Review.** Al finalizar cada Sprint se revisó el incremento desarrollado y se
-comparó el trabajo completado con lo planificado inicialmente, usando como evidencia el
-estado de cierre ("Done") de las Historias de Usuario y tareas del Sprint en GitHub
-Projects. Por ejemplo, al cierre del Sprint 3 se verificó específicamente que el flujo de
-pago funcionara de extremo a extremo probando tanto la integración de Stripe (#93) como
-la de PayPal (#94), y no solo que ambos issues estuvieran marcados como completados; y al
-cierre del Sprint 2 se validó que una Agencia pudiera completar el ciclo real de alta de
-propiedad con imágenes (#82, #83) antes de declarar el incremento como entregado.
-
-**Sprint Retrospective.** Después de cada Sprint se documentaron observaciones puntuales
-relacionadas con:
-
-- **Precisión de las estimaciones:** el Sprint 1 concentró 48 Story Points frente a un
-  promedio de 27 SP en los sprints intermedios, lo que evidenció una subestimación inicial
-  del esfuerzo que implica construir la infraestructura base (modelos de datos,
-  autenticación completa y pipeline de CI/CD) en una sola iteración.
-- **Dependencias no previstas:** el módulo de Reservas (#92) y los métodos de pago (#93,
-  #94) resultaron más interdependientes de lo planificado, ya que el Checkout (#96) no
-  podía probarse de forma aislada sin tener primero un modelo de Booking validado.
-- **Problemas de coordinación:** al ser un equipo de cinco Developers sin roles
-  diferenciados entre sí, varias tareas del Sprint 1 y Sprint 2 quedaron asignadas a
-  múltiples integrantes simultáneamente (visible en el campo Assignees de varios Issues),
-  lo que en retrospectiva sugirió la necesidad de una asignación más explícita por tarea
-  en los sprints siguientes.
-- **Oportunidades de mejora:** a partir del Sprint 3 se observó una distribución más
-  pareja del trabajo (49 SP repartidos entre 15 ítems, frente a 48 SP entre 20 ítems del
-  Sprint 1, pero sin nuevos bugs de pipeline), lo que se documentó como una mejora directa
-  derivada de la retrospectiva del Sprint 1.
-
-## 8. Uso de GitHub para la Simulación de Scrum
+## 6. Uso de GitHub para la Simulación de Scrum
 
 La implementación práctica de Scrum se apoyó en GitHub mediante los siguientes
 componentes:
 
-**GitHub Issues.** Cada Historia de Usuario y cada tarea técnica fue registrada como un
-Issue, etiquetado con su módulo correspondiente (`backend`, `frontend`, `mobile`,
-`client-web`, `admin-panel`, `security`, `devops`, `infrastructure`, `database`,
-`payments`, `documentation`, `enhancement`, `core`, `setup`, `ci-cd`) y su prioridad
-(`High`, `Medium`, `Low`). El campo Type distinguió entre `User Story` (22 ítems),
-`Task` (38 ítems), `Bug` (3 ítems: #48, #50, #60) y `Research` (1 ítem: #56).
+**GitHub Issues.** Cada Historia de Usuario fue registrada como un Issue, etiquetado con
+su módulo correspondiente (`admin-panel`, `agency-panel`, `client-web`, `mobile`,
+`backend`, `security`, `core`, `moderation`, `settings`, `inventory`, `feature`,
+`booking-core`, `ui-ux`, `notifications`, `search`, `conversion`, `payments`).
 
-**GitHub Projects.** Se utilizó un tablero (vista Kanban y vista de tabla "Backlog") con
-las columnas Product Backlog → Sprint Backlog → In progress → In review → Done. Cada
-Issue se asoció a un Sprint (de Sprint 0 a Sprint 5) mediante un campo personalizado de
-iteración, lo que permitió filtrar y agrupar el trabajo por Sprint directamente en el
-tablero. Adicionalmente se usaron campos personalizados de tamaño (Size: XS/S/M/L) y
-estimación numérica para dimensionar cada ítem.
+**GitHub Projects.** Se utilizó un tablero (vista Kanban y vista de tabla) con la columna
+Sprint Backlog como estado principal de planificación. Cada Issue se asoció a un Sprint
+(de Sprint 1 a Sprint 5) mediante un campo personalizado de iteración, lo que permitió
+filtrar y agrupar el trabajo por Sprint directamente en el tablero. Adicionalmente se usó
+un campo personalizado de tamaño (Size: XS/S/M/L) para dimensionar cada Historia de
+Usuario.
 
-**GitHub Actions.** Se implementaron automatizaciones para:
+**GitHub Actions.** Se implementaron automatizaciones para ejecución de pruebas, procesos
+de build, validaciones de calidad (lint) y empaquetado en contenedores, dando soporte
+técnico continuo a la entrega de cada Sprint.
 
-- Ejecución de pruebas (tests del backend).
-- Procesos de build.
-- Validaciones de calidad (lint con ESLint).
-- Empaquetado en contenedores (containerize) y gestión de releases.
-
-Sobre estas automatizaciones se registraron y resolvieron tres incidencias documentadas
-como Bugs durante el Sprint 1 (#48, #50, #60), lo que confirma que el pipeline de CI/CD no
-solo se configuró, sino que requirió iteración activa para estabilizarse.
-
-## 9. Gestión de Dependencias
+## 7. Gestión de Dependencias
 
 Durante la planificación se identificaron dependencias críticas entre Historias de
-Usuario y tareas técnicas:
+Usuario:
 
-- Todo el flujo de gestión de propiedades (HU-05 a HU-08, Sprint 2) depende de que el
-  modelo de datos de Propiedad en MongoDB (#81) y la autenticación de Agencias (Sprint 1)
-  estén implementados.
-- El listado y detalle de propiedades para el Cliente (HU-09 a HU-12, Sprint 3) depende
-  de que las Agencias ya hayan cargado su inventario en el Sprint 2.
-- La selección de fechas y precio (HU-15) depende del modelo de datos de Reservas con
-  validación de conflictos (#92).
-- El Checkout (HU-16) depende de HU-15 (fechas y precio) y de las integraciones de pago
-  Stripe (#93) y PayPal (#94).
-- El historial de reservas y su estado (HU-17) depende de que el flujo de pago (HU-16)
-  esté operativo.
-- La notificación a la Agencia (HU-18) depende de que exista una reserva confirmada, por
-  lo tanto de HU-16 (Checkout).
-- Las funcionalidades móviles de detalle y reservas (HU-21) dependen de que el login móvil
-  (HU-19) esté implementado.
-- Las notificaciones push móviles (HU-22) dependen de la configuración previa de Expo
-  Push Notifications como tarea técnica (#104).
-- El despliegue a producción (Sprint 5) depende de que el pipeline de CI/CD esté
-  estabilizado (resuelto en el Sprint 1) y de que la auditoría de seguridad del backend
-  (#106) y el monitoreo con Sentry (#107) se hayan completado en el Sprint 4.
+- Todo el Sprint 2 (gestión administrativa e inventario) depende de que el acceso de
+  Administrador y Agencia (Sprint 1) esté implementado.
+- La creación de reservas desde el back-office (US10, Sprint 3) depende de que exista
+  inventario de propiedades real, creado en US15 (Sprint 2).
+- El listado y filtrado de propiedades para el Cliente (US24, US25, Sprint 4) depende de
+  que las Agencias ya hayan cargado su inventario en el Sprint 2.
+- La selección de fechas y precio (US27) depende del modelo de datos de Reservas validado
+  en el back-office durante el Sprint 3.
+- El pago de la reserva (US28) depende de US27 (cálculo de precio) y de tener un modelo
+  de Reservas sin conflictos de fechas.
+- El historial de reservas del Cliente (US29) depende de que el flujo de pago (US28) esté
+  operativo.
+- Todo el Sprint 5 (experiencia móvil) depende de que la lógica de negocio equivalente ya
+  esté probada en el Sprint 4 (experiencia web), ya que ambos canales consumen el mismo
+  backend.
+- Las notificaciones push móviles (US37) dependen de la integración con el servicio de
+  notificaciones del dispositivo, configurada específicamente para ese canal.
 
-## 10. Resultados de la Implementación
+## 8. Resultados de la Implementación
 
 La aplicación del marco Scrum permitió:
 
-- Organizar el trabajo de manera incremental a lo largo de seis Sprints, desde la
-  fundación del proyecto hasta el despliegue a producción.
-- Priorizar funcionalidades según valor de negocio: primero infraestructura y
-  autenticación, luego gestión de Agencias, después experiencia de compra del Cliente,
-  posteriormente la réplica móvil, y finalmente el despliegue.
+- Organizar el trabajo de manera incremental a lo largo de cinco Sprints, desde el acceso
+  base hasta la paridad completa entre web y móvil.
+- Priorizar funcionalidades según valor de negocio: primero accesos, luego gestión
+  administrativa e inventario, después reservas desde el back-office, posteriormente la
+  experiencia web del Cliente, y finalmente su réplica móvil.
 - Gestionar dependencias técnicas de forma controlada, evitando por ejemplo construir el
-  Checkout antes de contar con un modelo de Reservas validado.
-- Dar seguimiento al progreso mediante herramientas colaborativas (GitHub Issues y
-  Projects), incluyendo la identificación y cierre de tres bugs de pipeline durante el
-  Sprint 1.
-- Mantener una visión clara del estado del proyecto en cada Sprint (entre 5 y 49 Story
+  pago del Cliente (US28) antes de contar con un modelo de Reservas validado en el
+  back-office.
+- Dar seguimiento al progreso de cada Sprint mediante sus propios eventos (Planning,
+  Daily Scrum, Review y Retrospective), documentando decisiones y aprendizajes
+  específicos de cada iteración en lugar de un seguimiento genérico para todo el
+  proyecto.
+- Mantener una visión clara del estado del proyecto en cada Sprint (entre 20 y 54 Story
   Points por iteración), así como trazabilidad completa desde la definición de requisitos
-  (Historias de Usuario) hasta la validación final de los incrementos (cierre de Issues).
+  hasta la validación final de los incrementos.
 
-## 11. Conclusiones
+## 9. Conclusiones
 
 La implementación de Scrum en el proyecto Movinin+ permitió estructurar el desarrollo de
-63 ítems de trabajo (164 Story Points) mediante seis iteraciones cortas y objetivos
-claramente definidos. El uso de Product Backlog, Sprint Backlog, Incrementos, eventos
-Scrum y herramientas de GitHub (Issues para Historias de Usuario y tareas, Projects con
-campo de iteración para Sprints) facilitó la organización del trabajo, el seguimiento
-continuo y la entrega progresiva de valor sobre la plataforma base de Movin' In.
+38 Historias de Usuario (178 Story Points) mediante cinco iteraciones, cada una con sus
+propios eventos de Planning, Daily Scrum, Review y Retrospective. Esta granularidad por
+Sprint facilitó identificar aprendizajes concretos de cada iteración, como la
+sobrecarga del Sprint 4 (54 SP) frente al resto, y aplicar ese aprendizaje en la
+planificación del Sprint 5.
 
-La experiencia demostró que Scrum constituye una metodología adecuada para proyectos de
-adaptación y extensión de software existente, especialmente cuando se combina con
-herramientas colaborativas ligeras y procesos automatizados de integración continua. La
-concentración de carga técnica en el Sprint 1 (48 SP) frente al resto de iteraciones (5 a
-49 SP) también dejó como aprendizaje la importancia de descomponer con mayor granularidad
-los sprints de infraestructura base en proyectos futuros.
+La experiencia demostró que documentar los eventos Scrum de forma específica para cada
+Sprint, en lugar de describirlos de manera general para todo el proyecto, ofrece una
+trazabilidad más fiel del proceso real de desarrollo y permite evidenciar cómo las
+decisiones tomadas en una retrospectiva influyeron directamente en la planificación de la
+siguiente iteración.
