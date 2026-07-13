@@ -1,4 +1,4 @@
-# Deployment Architecture: MongoDB Atlas, Render and Vercel
+
 
 ---
 
