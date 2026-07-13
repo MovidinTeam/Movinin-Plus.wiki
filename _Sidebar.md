@@ -45,4 +45,4 @@
 1. [Release Notes](https://github.com/MovidinTeam/Movinin-Plus/blob/main/.github/RELEASES.md)  
 1. [Contribution Guide](https://github.com/MovidinTeam/Movinin-Plus/blob/main/.github/CONTRIBUTING.md)  
 1. [Code of Conduct](https://github.com/MovidinTeam/Movinin-Plus/blob/main/.github/CODE_OF_CONDUCT.md)
-
+1. [Deployment: MongoDB Atlas, Render and Vercel](./Deployment:-MongoDB-Atlas,-Render-and-Vercel)
